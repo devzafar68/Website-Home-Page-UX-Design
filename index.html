@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentra — Expert Counseling Beyond School Walls</title>
+  <meta name="description" content="Connect with experienced, school-based counselors for personalised educational guidance that goes beyond the classroom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="sentra.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <div class="logo">
+      <div class="logo-icon gradient-teal">S</div>
+      <span class="logo-text">Sentra</span>
+    </div>
+    <div class="nav-links">
+      <a href="#services">Browse Services</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#quality">Quality Promise</a>
+    </div>
+    <div class="nav-cta">
+      <button class="btn btn-ghost">Sign In</button>
+      <button class="btn btn-teal" style="border-radius:9999px;box-shadow:0 4px 16px rgba(45,185,175,0.3)">Get Started</button>
+    </div>
+    <button class="mobile-toggle" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="glass mobile-menu" id="mobileMenu">
+    <a href="#services">Browse Services</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#quality">Quality Promise</a>
+    <hr />
+    <button class="btn" style="width:100%;justify-content:center;margin-bottom:0.5rem">Sign In</button>
+    <button class="btn btn-teal" style="width:100%;justify-content:center">Get Started</button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero gradient-hero">
+  <div class="hero-bg">
+    <div class="hero-blob" style="top:5rem;left:3rem;width:20rem;height:20rem;background:rgba(45,185,175,0.08)"></div>
+    <div class="hero-blob" style="bottom:5rem;right:3rem;width:24rem;height:24rem;background:rgba(70,180,220,0.08)"></div>
+    <div class="hero-blob" style="top:33%;left:33%;width:30rem;height:30rem;background:rgba(230,126,34,0.04)"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-grid-layout">
+      <div class="slide-up">
+        <div class="badge" style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.15);backdrop-filter:blur(8px);margin-bottom:1.5rem;padding:0.5rem 1rem;font-size:0.875rem">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--orange)"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          Trusted by 10,000+ Students & Parents
+        </div>
+        <h1>
+          <span style="color:#fff">Personalised Counseling</span><br />
+          <span class="text-gradient-hero">Beyond School Walls</span>
+        </h1>
+        <p class="subtitle">
+          Connect with experienced, school-based counselors who bring
+          <strong>daily insight</strong> and <strong>real-world expertise</strong> to guide your
+          educational journey — with care and clarity.
+        </p>
+        <div class="cta-row">
+          <button class="btn btn-cta btn-lg">
+            Find a Counselor
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <button class="btn btn-outline btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            Book a Free Consultation
+          </button>
+        </div>
+        <div class="trust-bar">
+          <div><p class="stat-value">500+</p><p class="stat-label">Expert Counselors</p></div>
+          <div><p class="stat-value">10K+</p><p class="stat-label">Students Helped</p></div>
+          <div><p class="stat-value">4.8★</p><p class="stat-label">Average Rating</p></div>
+        </div>
+      </div>
+
+      <!-- Floating Cards -->
+      <div class="hero-cards">
+        <div class="hero-card glass float" style="top:1rem;right:1rem;width:18rem">
+          <div class="card-header">
+            <div class="avatar gradient-teal" style="box-shadow:0 4px 16px rgba(45,185,175,0.3)">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
+            </div>
+            <div><p class="name">Dr. Sarah Mitchell</p><p class="role">IB & UK Admissions · 12 yrs</p></div>
+          </div>
+          <p class="quote">"Every student deserves guidance that truly understands them."</p>
+          <div class="stars">
+            <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+        </div>
+
+        <div class="hero-card glass float-d" style="top:11rem;left:-1rem;width:16rem">
+          <div class="card-header">
+            <div class="avatar bg-purple-20" style="color:var(--purple)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div><p class="name">Ahmed & Family</p><p class="role">Parent · Dubai</p></div>
+          </div>
+          <p class="quote" style="font-style:normal">"Helped my daughter get into Oxford! The personalised support was incredible."</p>
+        </div>
+
+        <div class="hero-card glass float-s" style="bottom:2rem;right:3rem;width:15rem">
+          <div class="card-header">
+            <div class="avatar bg-orange-20" style="color:var(--orange)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
+            <div><p class="name">Ms. Aisha Lawan</p><p class="role">Scholarships · 15 yrs</p></div>
+          </div>
+          <div style="display:flex;gap:0.5rem">
+            <span class="badge bg-teal-10 text-teal" style="font-size:0.7rem">Top Performer</span>
+            <span class="badge bg-gold-10 text-gold" style="font-size:0.7rem">★ 4.9</span>
+          </div>
+        </div>
+
+        <div class="hero-card glass float" style="bottom:11rem;left:2rem;border-radius:0.75rem;padding:0.75rem 1rem">
+          <div style="display:flex;align-items:center;gap:0.5rem">
+            <div style="width:0.75rem;height:0.75rem;border-radius:50%;background:var(--teal);animation:pulseGlow 2s infinite"></div>
+            <p style="font-size:0.75rem;font-weight:500;color:var(--fg)">12 counselors online now</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-wave">
+    <svg viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none"><path d="M0 60C240 120 480 20 720 60C960 100 1200 30 1440 70V120H0V60Z" fill="hsl(210,30%,98%)"/></svg>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services reveal" id="services-section">
+  <div class="container" style="text-align:center">
+    <p class="section-label">What We Offer</p>
+    <h2 class="section-title">Guidance For Every Step of Your Journey</h2>
+    <p class="section-subtitle" style="margin-bottom:4rem">Our counselors provide expert support across the areas that matter most to students and families.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="svc-icon bg-teal-10 text-teal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        </div>
+        <h3>Career Planning</h3>
+        <p>Explore career paths aligned with your strengths, interests, and aspirations with expert guidance.</p>
+        <span class="learn-more">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon bg-purple-10 text-purple">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3>Academic Issues</h3>
+        <p>Get support for academic challenges, study strategies, and course selection decisions.</p>
+        <span class="learn-more">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon bg-orange-10 text-orange">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+        </div>
+        <h3>Major Discovery</h3>
+        <p>Discover the right university major through personalized assessments and counselor insights.</p>
+        <span class="learn-more">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon bg-gold-10 text-gold">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
+        </div>
+        <h3>Scholarship Applications</h3>
+        <p>Navigate scholarship opportunities with expert help on applications, essays, and interviews.</p>
+        <span class="learn-more">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEARCH ===== -->
+<section class="search-section reveal" id="services">
+  <div class="container" style="text-align:center">
+    <h2 class="section-title">How can our experienced counselors help you today?</h2>
+    <p class="section-subtitle" style="margin-bottom:2rem">Search for expert guidance in any area of student counseling</p>
+    <div class="search-bar glass pulse-glow">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2" style="margin-left:0.5rem"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" placeholder="Search for counseling services..." />
+      <button class="btn btn-teal" style="border-radius:0.625rem;padding:0.5rem 1.25rem;font-size:0.875rem">Search</button>
+    </div>
+    <div class="tags">
+      <button class="tag">🎓 IB Programs</button>
+      <button class="tag">🇬🇧 UK Admissions</button>
+      <button class="tag">🇺🇸 US Admissions</button>
+      <button class="tag">💰 Scholarships</button>
+      <button class="tag">📝 Essay Review</button>
+      <button class="tag">🧭 Career Planning</button>
+    </div>
+    <button class="btn btn-outline-teal" style="border-radius:9999px;padding:0.75rem 2rem">Browse All Counselors</button>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="how-it-works gradient-section reveal" id="how-it-works">
+  <div class="container" style="text-align:center">
+    <p class="section-label">Simple Process</p>
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-subtitle" style="margin-bottom:4rem">Four simple steps to connect with the perfect counselor for your needs.</p>
+    <div class="steps-grid">
+      <div class="steps-connector"></div>
+      <div class="step">
+        <div class="step-icon-wrap">
+          <div class="step-icon" style="box-shadow:0 0 0 4px rgba(45,185,175,0.15)">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <div class="step-number gradient-teal">1</div>
+        </div>
+        <h3>Browse & Search</h3>
+        <p>Explore our curated directory of verified, school-based counselors by specialty, experience, and ratings.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon-wrap">
+          <div class="step-icon" style="box-shadow:0 0 0 4px rgba(116,97,210,0.15)">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="step-number gradient-teal">2</div>
+        </div>
+        <h3>Get in Touch</h3>
+        <p>Contact counselors directly to discuss your needs and requirements.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon-wrap">
+          <div class="step-icon" style="box-shadow:0 0 0 4px rgba(230,126,34,0.15)">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          </div>
+          <div class="step-number gradient-teal">3</div>
+        </div>
+        <h3>Place Your Order</h3>
+        <p>Book your counseling session with secure payment and flexible scheduling.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon-wrap">
+          <div class="step-icon" style="box-shadow:0 0 0 4px rgba(218,165,32,0.15)">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="step-number gradient-teal">4</div>
+        </div>
+        <h3>Review & Approve</h3>
+        <p>Get your deliverables, review the work, and approve when fully satisfied.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== POST A BRIEF ===== -->
+<section class="post-brief reveal">
+  <div class="bg-accent"></div>
+  <div class="container">
+    <div class="brief-grid">
+      <div class="brief-left">
+        <span class="badge bg-teal-10 text-teal" style="margin-bottom:1rem;display:inline-flex">New Feature</span>
+        <h2>Not sure who to pick?<br /><span class="text-gradient">Post a Brief instead.</span></h2>
+        <p>Describe what you need help with and let counselors come to you. Receive personalized offers, compare options, and choose the best fit for your needs — all in one place.</p>
+        <ul class="check-list">
+          <li><div class="check-circle gradient-teal"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>Describe your requirements in detail</li>
+          <li><div class="check-circle gradient-teal"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>Receive offers from qualified counselors</li>
+          <li><div class="check-circle gradient-teal"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>Compare pricing, ratings, and expertise</li>
+          <li><div class="check-circle gradient-teal"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>Choose the best match and get started</li>
+        </ul>
+        <button class="btn btn-cta" style="border-radius:0.75rem;padding:0.875rem 2rem;font-size:1rem;box-shadow:0 8px 30px rgba(230,126,34,0.3)">Post Your Brief Now</button>
+      </div>
+      <div style="position:relative">
+        <div class="brief-card glass" style="box-shadow:0 20px 60px rgba(0,0,0,0.1)">
+          <div class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <h4>Student Brief</h4>
+            <span class="badge" style="background:var(--muted-bg);margin-left:auto;font-size:0.7rem">Open</span>
+          </div>
+          <p class="brief-text">"Looking for an experienced counselor to help with UK university applications, specifically for Medicine programs at Russell Group universities."</p>
+          <div class="brief-tags">
+            <span>UK Admissions</span>
+            <span>Medicine</span>
+          </div>
+          <div class="offer-row">
+            <div class="offer-left">
+              <div class="offer-avatar gradient-teal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><p class="offer-name">Dr. Sarah M.</p><p class="offer-rating">⭐ 4.9</p></div>
+            </div>
+            <div style="text-align:right"><p class="offer-price">$120</p><p class="offer-time">⏱ 3 days</p></div>
+          </div>
+          <div class="offer-row">
+            <div class="offer-left">
+              <div class="offer-avatar gradient-teal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><p class="offer-name">Mr. James K.</p><p class="offer-rating">⭐ 4.7</p></div>
+            </div>
+            <div style="text-align:right"><p class="offer-price">$95</p><p class="offer-time">⏱ 5 days</p></div>
+          </div>
+        </div>
+        <div class="brief-blur"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials reveal">
+  <div class="container" style="text-align:center">
+    <p class="section-label">Stories That Inspire</p>
+    <h2 class="section-title">Trusted by Students & Parents Worldwide</h2>
+    <p class="section-subtitle" style="margin-bottom:4rem">Real stories from families who found the guidance they needed.</p>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <p class="quote-text">"Sentra connected us with a counselor who truly understood our daughter's ambitions. She got into her dream university in London!"</p>
+        <div class="testimonial-footer">
+          <div class="testimonial-avatar bg-teal-20 text-teal">FA</div>
+          <div><p class="testimonial-name">Fatima Al-Hassan</p><p class="testimonial-role">Parent · UAE</p></div>
+          <div class="testimonial-stars">
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <p class="quote-text">"The career planning sessions helped me discover my passion for biomedical engineering. My counselor's daily school experience made the advice incredibly practical."</p>
+        <div class="testimonial-footer">
+          <div class="testimonial-avatar bg-purple-20 text-purple">DC</div>
+          <div><p class="testimonial-name">David Chen</p><p class="testimonial-role">Student · Singapore</p></div>
+          <div class="testimonial-stars">
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V21z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+        <p class="quote-text">"We were overwhelmed by scholarship options. Our Sentra counselor guided us through every application — my son received a full scholarship!"</p>
+        <div class="testimonial-footer">
+          <div class="testimonial-avatar bg-orange-20 text-orange">MS</div>
+          <div><p class="testimonial-name">Maria Santos</p><p class="testimonial-role">Parent · Philippines</p></div>
+          <div class="testimonial-stars">
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MISSION ===== -->
+<section class="mission reveal">
+  <div class="container">
+    <div class="mission-content">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title" style="font-size:2.25rem">The Mission Behind Sentra</h2>
+      <p>Students and parents often struggle to find trusted, personalised guidance when it comes to education decisions — from choosing the right course or school to navigating complex admissions processes.</p>
+      <p>At the same time, school-based counselors — who hold deep daily expertise working with students — are often <strong>limited to supporting only those within their own institution</strong>.</p>
+      <p class="highlight">Sentra bridges this gap by connecting students and parents with <span class="text-gradient" style="font-weight:700">experienced, school-based counselors</span> who can offer guidance beyond the walls of their own school.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY COUNSELORS ===== -->
+<section class="why-counselors gradient-section reveal">
+  <div class="container" style="text-align:center">
+    <p class="section-label">Why Choose Us</p>
+    <h2 class="section-title">Why Our Counselors Stand Out</h2>
+    <div style="height:4rem"></div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon bg-teal-10 text-teal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3l6 6m0-6L2 9"/><path d="M22 3l-6 6m6-6l-6 6"/><path d="M2 17h.01"/><path d="M7 17h4.01"/><path d="M22 17h-4.01"/><path d="M10 3v4"/><path d="M14 3v4"/><rect x="2" y="11" width="20" height="10" rx="2"/></svg>
+        </div>
+        <h3>School-Based Professionals</h3>
+        <p>Our counselors work in real schools every day, giving them unmatched understanding of the education landscape and student needs.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon bg-purple-10 text-purple">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Daily Expertise</h3>
+        <p>Unlike independent consultants, our counselors engage with students daily — their advice is current, practical, and grounded in reality.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon bg-gold-10 text-gold">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        </div>
+        <h3>Years of Success</h3>
+        <p>Backed by years of proven track records helping students gain admission to top universities and programs worldwide.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon bg-orange-10 text-orange">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3>Beyond School Walls</h3>
+        <p>Sentra allows counselors to extend their expertise beyond their own school, helping any student who needs guidance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUALITY PROMISE ===== -->
+<section class="quality reveal" id="quality">
+  <div class="container" style="text-align:center">
+    <p class="section-label">Trust & Quality</p>
+    <h2 class="section-title">Our Quality Promise</h2>
+    <div style="height:4rem"></div>
+    <div class="quality-grid">
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <p class="metric-label">Rating Threshold</p>
+          <p class="metric-value">3.5 / 5</p>
+          <p class="metric-desc">Counselors must maintain a minimum rating to stay active on the platform.</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <p class="metric-label">Smart Weighted Ratings</p>
+          <p class="metric-value">AI-Powered</p>
+          <p class="metric-desc">Our algorithm weighs recent reviews more heavily, ensuring ratings reflect current performance.</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <p class="metric-label">Automatic Suspension</p>
+          <p class="metric-value">Zero Tolerance</p>
+          <p class="metric-desc">Counselors falling below quality standards are automatically suspended pending review.</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+          <p class="metric-label">Recognition Badges</p>
+          <p class="metric-value">Earned Merit</p>
+          <p class="metric-desc">Top counselors earn visible badges that showcase their excellence and track record.</p>
+        </div>
+      </div>
+      <div class="rating-card glass" style="box-shadow:0 12px 40px rgba(0,0,0,0.1)">
+        <p style="font-size:0.875rem;color:var(--muted);margin-bottom:0.5rem">Platform Average</p>
+        <p class="rating-big">4.8</p>
+        <div class="stars" style="justify-content:center;margin-bottom:0.25rem">
+          <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="star-svg" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="star-svg" viewBox="0 0 20 20" style="opacity:0.4"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="rating-sub">Based on 2,400+ reviews</p>
+        <div style="height:1.5rem"></div>
+        <div class="rating-bar-row"><span class="bar-label">5</span><svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" fill="var(--gold)"/></svg><div class="rating-bar"><div class="rating-bar-fill gradient-teal" style="width:78%"></div></div><span class="bar-pct">78%</span></div>
+        <div class="rating-bar-row"><span class="bar-label">4</span><svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" fill="var(--gold)"/></svg><div class="rating-bar"><div class="rating-bar-fill gradient-teal" style="width:15%"></div></div><span class="bar-pct">15%</span></div>
+        <div class="rating-bar-row"><span class="bar-label">3</span><svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" fill="var(--gold)"/></svg><div class="rating-bar"><div class="rating-bar-fill gradient-teal" style="width:5%"></div></div><span class="bar-pct">5%</span></div>
+        <div class="rating-bar-row"><span class="bar-label">2</span><svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" fill="var(--gold)"/></svg><div class="rating-bar"><div class="rating-bar-fill gradient-teal" style="width:1%"></div></div><span class="bar-pct">1%</span></div>
+        <div class="rating-bar-row"><span class="bar-label">1</span><svg class="star-sm" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z" fill="var(--gold)"/></svg><div class="rating-bar"><div class="rating-bar-fill gradient-teal" style="width:1%"></div></div><span class="bar-pct">1%</span></div>
+        <div class="rating-badges">
+          <span class="badge bg-teal-10 text-teal"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg> Top Performer</span>
+          <span class="badge bg-gold-10 text-gold"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Trusted</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="cta-blob" style="top:2rem;left:5rem;width:18rem;height:18rem;background:rgba(45,185,175,0.1)"></div>
+  <div class="cta-blob" style="bottom:2rem;right:5rem;width:20rem;height:20rem;background:rgba(230,126,34,0.06)"></div>
+  <div class="container cta-content">
+    <div class="badge" style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.1);backdrop-filter:blur(8px);margin-bottom:2rem;display:inline-flex">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      Your future starts with the right guidance
+    </div>
+    <h2>Start Your Guidance<br />Journey Today</h2>
+    <p class="cta-sub">Join thousands of students and families who found clarity, confidence, and the perfect path forward with Sentra.</p>
+    <div class="cta-buttons">
+      <button class="btn btn-cta btn-lg">Find a Counselor <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+      <button class="btn btn-outline btn-lg">Become a Counselor</button>
+    </div>
+    <div class="trust-row">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Verified Counselors</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Secure Payments</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Satisfaction Guarantee</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1rem">
+          <div class="logo-icon gradient-teal" style="width:36px;height:36px;border-radius:0.75rem;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:1.125rem;box-shadow:0 4px 16px rgba(45,185,175,0.3)">S</div>
+          <span style="font-weight:800;font-size:1.25rem;color:#fff">Sentra</span>
+        </div>
+        <p class="brand-desc">Connecting students with expert, school-based counselors for personalized educational guidance that goes beyond the classroom.</p>
+        <div class="contact-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> support@sentra.com</div>
+        <div class="contact-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 (800) 555-0123</div>
+        <div class="contact-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Dubai, UAE</div>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul><li><a href="#">Browse Counselors</a></li><li><a href="#">Post a Brief</a></li><li><a href="#">How It Works</a></li><li><a href="#">Quality Promise</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookie Policy</a></li><li><a href="#">Refund Policy</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Sentra. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="sentra.js"></script>
+</body>
+</html>
